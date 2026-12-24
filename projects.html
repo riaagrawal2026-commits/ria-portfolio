@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Explore Ria Agrawal's hands-on Bluetooth-controlled hovercraft project.">
+    <meta name="theme-color" content="#f7f3ea">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Ccircle%20cx='32'%20cy='32'%20r='29'%20fill='%23f7f3ea'%20stroke='%2392723f'%20stroke-width='2'/%3E%3Ctext%20x='32'%20y='38'%20text-anchor='middle'%20font-family='Georgia'%20font-size='20'%20fill='%2392723f'%3ERA%3C/text%3E%3C/svg%3E">
+    <title>Projects | Ria Agrawal</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <script src="js/main.js" defer></script>
+  </head>
+  <body id="top">
+    <div class="scroll-progress" aria-hidden="true"><div class="scroll-progress-fill"></div></div>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="wordmark" href="index.html" aria-label="Ria Agrawal, home">
+          <span class="wordmark-mark" aria-hidden="true">RA</span><span>Ria Agrawal</span>
+        </a>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-navigation">
+          <span class="menu-toggle-label">Menu</span>
+          <span class="menu-toggle-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+        <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+          <a href="index.html">Home</a>
+          <a href="about.html">About</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <header class="page-hero section-shell">
+        <p class="eyebrow">LEARNING BY MAKING</p>
+        <h1 class="page-title">A project in<br><em>motion.</em></h1>
+        <p class="page-intro">
+          A hands-on group project combining embedded code, Bluetooth, and a
+          custom Android controller.
+        </p>
+      </header>
+
+      <section class="projects-section projects-page-section" aria-labelledby="projects-title">
+        <div class="section-shell">
+          <div class="projects-heading">
+            <div class="section-heading">
+              <p class="eyebrow">01 / SELECTED WORK</p>
+              <h2 id="projects-title">Made to move.<br><em>Built to learn.</em></h2>
+            </div>
+            <p class="projects-intro">
+              A low-cost prototype combining smartphone control and onboard
+              obstacle avoidance.
+            </p>
+          </div>
+
+          <article class="project-card">
+            <div class="project-media">
+              <figure class="project-featured-image">
+                <img
+                  src="assets/wokwi-simulation.png"
+                  alt="Wokwi workspace showing the hovercraft Arduino sketch and a simulated circuit with an ultrasonic sensor."
+                >
+                <figcaption>Wokwi simulation</figcaption>
+              </figure>
+              <p class="project-media-caption">Hardware assembly in progress — software simulation &amp; Android controller complete.</p>
+            </div>
+            <div class="project-details">
+              <p class="project-subtitle">Multidisciplinary Team Project (3 CSE, 1 EEE) · Under ₹3,500 Prototype</p>
+              <h3>Android-Controlled Hovercraft with Bluetooth &amp; Obstacle Avoidance</h3>
+              <p class="project-description">
+                A lightweight, low-cost hovercraft prototype that floats on a
+                cushion of air to reduce friction. It is controlled wirelessly
+                via a custom Android app over Bluetooth (HC-05, 8–10 m range)
+                and runs on an Arduino using a continuous
+                <strong>sense–decide–act</strong> loop. An onboard ultrasonic
+                sensor (HC-SR04) constantly monitors the path ahead and
+                automatically overrides forward thrust to stop collisions while
+                keeping the lift fan running for stability.
+              </p>
+              <div class="contribution">
+                <h4>My contribution</h4>
+                <ul class="contribution-list">
+                  <li>Developed and debugged Arduino firmware for movement commands and ultrasonic obstacle checks under 40 cm.</li>
+                  <li>Built the <code>hovercraft_controller</code> Android app in MIT App Inventor with directional and stop controls and Bluetooth status tracking.</li>
+                  <li>Assisted with hardware-software integration.</li>
+                </ul>
+              </div>
+              <ul class="project-tags" aria-label="Project technologies">
+                <li>Arduino Uno</li>
+                <li>Embedded C/C++</li>
+                <li>HC-05 Bluetooth</li>
+                <li>HC-SR04 Ultrasonic Sensor</li>
+                <li>L298N Motor Driver</li>
+                <li>Relay Module</li>
+                <li>MIT App Inventor</li>
+              </ul>
+              <span class="project-link-badge">Code / Demo coming soon</span>
+              <a class="project-progress-link" href="progress.html">
+                <span class="progress-icon" aria-hidden="true">↗</span>
+                <span>Project progress</span>
+              </a>
+            </div>
+          </article>
+
+          <section class="project-applications" aria-labelledby="applications-title">
+            <div class="applications-heading">
+              <p class="eyebrow">POTENTIAL APPLICATIONS</p>
+              <h3 id="applications-title">Where this kind of mobility could help.</h3>
+            </div>
+            <div class="application-grid">
+              <article class="application-card">
+                <h4>Flood-relief operations</h4>
+                <p>Navigate flooded, muddy, or shallow-water zones where standard wheeled vehicles can get stuck.</p>
+              </article>
+              <article class="application-card">
+                <h4>Amphibious surveillance</h4>
+                <p>Move across mixed terrain such as sand, mud, shallow water, and ice.</p>
+              </article>
+              <article class="application-card">
+                <h4>Cost-effective remote control</h4>
+                <p>Use a smartphone instead of dedicated RC transmitter and receiver hardware to keep costs low.</p>
+              </article>
+              <article class="application-card">
+                <h4>Autonomous safety foundations</h4>
+                <p>Apply ultrasonic collision-avoidance logic similar to safety foundations in mobile robots, drones, and semi-autonomous vehicles.</p>
+              </article>
+            </div>
+          </section>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="section-shell footer-inner">
+        <a class="wordmark footer-wordmark" href="index.html">
+          <span class="wordmark-mark" aria-hidden="true">RA</span><span>Ria Agrawal</span>
+        </a>
+        <p>Made with curiosity, one step at a time.</p>
+        <a class="back-to-top" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
